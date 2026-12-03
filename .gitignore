@@ -1,0 +1,42 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# ChromaDB & local databases
+chroma_db/
+**/chroma_db/
+*.sqlite3
+*.sqlite
+*.db
+
+# Large model, serialized, binary, and archive files
+*.joblib
+*.pkl
+*.pickle
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.h5
+*.parquet
+*.arrow
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+.huggingface/
+
+# OS files
+.DS_Store
+

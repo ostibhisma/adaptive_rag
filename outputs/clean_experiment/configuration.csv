@@ -1,0 +1,2 @@
+n,unanswerable,clf_train,train_size,ollama_model,judge_model,output,cache,chunk_size,chunk_overlap,max_k,benchmark_dir,benchmark_json,extended,ollama_url,actual_questions,corpus_articles,embedding_model,seed,methods
+25,10,true,1002,qwen3:4b-instruct,qwen3:4b-instruct,outputs/clean_experiment,outputs,512,100,8,,,False,http://localhost:11434,60,313,BAAI/bge-small-en-v1.5,42,naive | hybrid | adaptive | adaptive_rag_only | direct_llm

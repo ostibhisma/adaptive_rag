@@ -1,0 +1,5 @@
+metric,questions,oracle_best_mean
+exact_match,50,0.56
+f1,50,0.71023432481497
+faithfulness,49,0.9812925170068026
+task_success,60,0.6166666666666667
